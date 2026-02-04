@@ -1,0 +1,25 @@
+# Системные файлы macOS
+.DS_Store
+
+# Системные файлы Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+
+# Файлы и папки IDE (PyCharm, VS Code, Sublime Text, и т.д.)
+.idea/
+.vscode/
+*~
+*.log
+
+# Виртуальные окружения Python
+venv/
+env/
+
+# Зависимости NPM
+node_modules/
+
+# Файлы, которые создает сам Chrome при работе расширения локально
+# (Полезно игнорировать, если вдруг появятся)
+.manifest.json.pb
