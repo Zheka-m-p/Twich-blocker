@@ -4,11 +4,28 @@
   <meta charset="UTF-8">
   <style>
     body { width: 220px; padding: 15px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    label { font-size: 12px; font-weight: bold; color: #555; }
+    label { font-size: 12px; font-weight: bold; color: #555; display: block; }
     input { width: 100%; margin: 5px 0 15px 0; padding: 5px; box-sizing: border-box; }
     button { width: 100%; padding: 8px; background: #9146FF; color: white; border: none; border-radius: 4px; cursor: pointer; }
     button:hover { background: #772ce8; }
     #status { font-size: 11px; color: #888; text-align: center; margin-top: 10px; }
+
+    /* Стили для шкалы прогресса */
+    .progress-bar-container {
+      width: 100%;
+      background-color: #f3f3f3;
+      border-radius: 5px;
+      margin-top: 10px;
+      overflow: hidden;
+    }
+    .progress-bar {
+      width: 0%;
+      height: 10px;
+      background-color: #9146FF; /* Фирменный фиолетовый цвет Твича */
+      text-align: center;
+      line-height: 10px;
+      color: white;
+    }
   </style>
 </head>
 <body>
@@ -21,6 +38,10 @@
   <input type="text" id="urlInput" placeholder="https://stepik.org">
 
   <button id="saveBtn">Сохранить настройки</button>
+
+  <div class="progress-bar-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
 
   <div id="status">Загрузка...</div>
 
